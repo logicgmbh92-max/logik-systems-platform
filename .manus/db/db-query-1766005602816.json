@@ -1,0 +1,148 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 27sYw5PWrZNacF3.root --database 7dvRvsuwFwiEzV2UFDxeWj --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "agentPerformanceMetrics"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "agiDecisionLogs"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "aiSystems"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "alerts"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "apiKeys"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "auditReports"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "auditTrail"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "automationMetrics"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "blogPosts"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "certificationSteps"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "certificationWorkflows"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "complianceChecks"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "complianceDeadlines"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "complianceReportSchedules"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "complianceRules"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "contactActivityLog"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "contactInquiries"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "custom_dashboard_templates"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "dashboardLayouts"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "documentAnalysis"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "dripCampaigns"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "dripEnrollments"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "externalIntegrations"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "industryTemplates"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "knowledgeGraph"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "learningJournal"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "marketMetrics"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "marketingCampaigns"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "payments"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "pushSubscriptions"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "referralRewards"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "referrals"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "regulatoryUpdates"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "report_history"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "revenueHistory"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "schedulerStatus"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "socialMediaPosts"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "subscriptions"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "tenantUsers"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "tenants"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "userPreferences"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "users"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "webhookDeliveries"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "webhooks"
+    },
+    {
+      "Tables_in_7dvRvsuwFwiEzV2UFDxeWj": "whiteLabelSettings"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_7dvRvsuwFwiEzV2UFDxeWj\n__drizzle_migrations\nagentPerformanceMetrics\nagiDecisionLogs\naiSystems\nalerts\napiKeys\nauditReports\nauditTrail\nautomationMetrics\nblogPosts\ncertificationSteps\ncertificationWorkflows\ncomplianceChecks\ncomplianceDeadlines\ncomplianceReportSchedules\ncomplianceRules\ncontactActivityLog\ncontactInquiries\ncustom_dashboard_templates\ndashboardLayouts\ndocumentAnalysis\ndripCampaigns\ndripEnrollments\nexternalIntegrations\nindustryTemplates\nknowledgeGraph\nlearningJournal\nmarketMetrics\nmarketingCampaigns\npayments\npushSubscriptions\nreferralRewards\nreferrals\nregulatoryUpdates\nreport_history\nrevenueHistory\nschedulerStatus\nsocialMediaPosts\nsubscriptions\ntenantUsers\ntenants\nuserPreferences\nusers\nwebhookDeliveries\nwebhooks\nwhiteLabelSettings\n",
+  "stderr": "",
+  "execution_time_ms": 95
+}

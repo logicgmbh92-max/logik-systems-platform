@@ -1,0 +1,1 @@
+ALTER TABLE `pushSubscriptions` MODIFY COLUMN `endpoint` varchar(255) NOT NULL;

@@ -1,0 +1,20 @@
+CREATE TABLE `automationMetrics` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`timestamp` timestamp NOT NULL DEFAULT (now()),
+	`intervalMinutes` int NOT NULL,
+	`maxLeadsPerRun` int NOT NULL,
+	`aggressiveMode` boolean NOT NULL DEFAULT false,
+	`totalRuns` int NOT NULL DEFAULT 0,
+	`leadsProcessed` int NOT NULL DEFAULT 0,
+	`emailsSent` int NOT NULL DEFAULT 0,
+	`hotLeadsDetected` int NOT NULL DEFAULT 0,
+	`errors` int NOT NULL DEFAULT 0,
+	`viralCoefficient` decimal(5,2) NOT NULL DEFAULT '0.00',
+	`totalScheduled` int NOT NULL DEFAULT 0,
+	`emailsPending` int NOT NULL DEFAULT 0,
+	`emailsOpened` int NOT NULL DEFAULT 0,
+	`emailsClicked` int NOT NULL DEFAULT 0,
+	`sequenceStats` text,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	CONSTRAINT `automationMetrics_id` PRIMARY KEY(`id`)
+);

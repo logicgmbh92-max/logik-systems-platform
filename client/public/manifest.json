@@ -1,0 +1,69 @@
+{
+  "name": "LOGIK SYSTEMS - EU AI Act Compliance",
+  "short_name": "LOGIK SYSTEMS",
+  "description": "Die All-in-One Plattform für EU AI Act Compliance. Automatisierte Risikobewertung, Echtzeit-Monitoring und audit-fertige Dokumentation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "LOGIK SYSTEMS Dashboard"
+    },
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "LOGIK SYSTEMS Mobile"
+    }
+  ],
+  "categories": ["business", "productivity", "utilities"],
+  "lang": "de-DE",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Zum Dashboard",
+      "url": "/dashboard",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "AI Systeme",
+      "short_name": "AI Systeme",
+      "description": "AI Systeme verwalten",
+      "url": "/dashboard/systems",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Risk Assessment",
+      "short_name": "Risk",
+      "description": "Risikobewertung durchführen",
+      "url": "/dashboard/risk-assessment",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

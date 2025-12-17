@@ -1,0 +1,21 @@
+CREATE TABLE `blogPosts` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`title` varchar(255) NOT NULL,
+	`slug` varchar(255) NOT NULL,
+	`metaDescription` varchar(320),
+	`metaKeywords` text,
+	`excerpt` text,
+	`content` text NOT NULL,
+	`coverImage` varchar(500),
+	`category` enum('eu-ai-act','compliance','risk-management','case-studies','guides') NOT NULL,
+	`tags` text,
+	`authorId` int NOT NULL,
+	`authorName` varchar(255),
+	`status` enum('draft','published','archived') NOT NULL DEFAULT 'draft',
+	`publishedAt` timestamp,
+	`viewCount` int NOT NULL DEFAULT 0,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `blogPosts_id` PRIMARY KEY(`id`),
+	CONSTRAINT `blogPosts_slug_unique` UNIQUE(`slug`)
+);

@@ -1,0 +1,22 @@
+CREATE TABLE `contactInquiries` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`firstName` varchar(100) NOT NULL,
+	`lastName` varchar(100) NOT NULL,
+	`email` varchar(320) NOT NULL,
+	`phone` varchar(50),
+	`company` varchar(255) NOT NULL,
+	`jobTitle` varchar(255),
+	`companySize` enum('1-10','11-50','51-200','201-500','501-1000','1000+'),
+	`industry` enum('finance','healthcare','automotive','manufacturing','technology','retail','government','education','other'),
+	`reason` enum('demo','enterprise','partnership','support','press','other') NOT NULL,
+	`aiSystemsCount` int,
+	`preferredDemoSlot` enum('morning','afternoon','evening'),
+	`message` text NOT NULL,
+	`status` enum('new','contacted','qualified','converted','closed') NOT NULL DEFAULT 'new',
+	`assignedTo` int,
+	`notes` text,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	`contactedAt` timestamp,
+	CONSTRAINT `contactInquiries_id` PRIMARY KEY(`id`)
+);
