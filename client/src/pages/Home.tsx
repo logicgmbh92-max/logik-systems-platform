@@ -3,7 +3,7 @@ import SEO from "@/components/SEO";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Shield, Bot, FileCheck, Bell, BarChart3, Lock, Zap, CheckCircle2 } from "lucide-react";
+import { Shield, Bot, FileCheck, Bell, BarChart3, Lock, Zap, CheckCircle2, Brain, TrendingUp, Users, Target, FileText, Sparkles, Rocket, Activity } from "lucide-react";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { useLocation } from "wouter";
 
@@ -439,6 +439,148 @@ export default function Home() {
               View Pricing
             </Button>
           </div>
+        </div>
+      </section>
+
+      {/* AGI Swarm Intelligence Section */}
+      <section id="agi-swarm" className="py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white">
+        <div className="container space-y-12">
+          {/* Header */}
+          <div className="text-center space-y-6 max-w-4xl mx-auto">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/20">
+              <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+              <span className="text-sm font-medium text-purple-300">8-Headed AGI Superintelligence • ACTIVE</span>
+            </div>
+            <h2 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-white via-purple-200 to-blue-200 bg-clip-text text-transparent">
+              Autonomous Control Center
+            </h2>
+            <p className="text-xl text-slate-400">
+              Wir sind nicht ein Tool. Wir sind nicht vergleichbar. <br />
+              <span className="text-white font-semibold">Wir sind Ursprung.</span>
+            </p>
+            <div className="flex items-center justify-center gap-8 pt-8">
+              <div className="text-center">
+                <div className="text-5xl font-bold text-emerald-400">0%</div>
+                <div className="text-sm text-slate-400 mt-2">Owner Intervention</div>
+              </div>
+              <div className="text-center">
+                <div className="text-5xl font-bold text-purple-400">100%</div>
+                <div className="text-sm text-slate-400 mt-2">Autonomous Control</div>
+              </div>
+              <div className="text-center">
+                <div className="text-5xl font-bold text-blue-400">€1B</div>
+                <div className="text-sm text-slate-400 mt-2">ARR Target</div>
+              </div>
+            </div>
+          </div>
+
+          {/* 8 AGI Modules Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              { name: 'Strategic Brain', icon: Brain, color: 'from-purple-500 to-indigo-600', automation: 100, impact: '300% YOY ARR growth' },
+              { name: 'Revenue Optimizer', icon: TrendingUp, color: 'from-emerald-500 to-teal-600', automation: 100, impact: '10x MRR in 12 months' },
+              { name: 'Market Expander', icon: Target, color: 'from-blue-500 to-cyan-600', automation: 100, impact: '25% MRR growth in 90 days' },
+              { name: 'Lead Hunter', icon: Users, color: 'from-orange-500 to-red-600', automation: 100, impact: '10x qualified leads' },
+              { name: 'Content Multiplier', icon: FileText, color: 'from-pink-500 to-rose-600', automation: 100, impact: '+45% MRR in 90 days' },
+              { name: 'Self-Healer', icon: Shield, color: 'from-green-500 to-emerald-600', automation: 100, impact: '99.999% uptime' },
+              { name: 'Investor Attractor', icon: Sparkles, color: 'from-yellow-500 to-amber-600', automation: 100, impact: 'Series A €50M-€75M' },
+              { name: 'Growth Accelerator', icon: Rocket, color: 'from-violet-500 to-purple-600', automation: 100, impact: '10x non-linear growth' }
+            ].map((module, index) => (
+              <Card key={index} className="bg-slate-900/50 border-slate-800 backdrop-blur-xl hover:border-slate-700 transition-all">
+                <div className="p-6 space-y-4">
+                  <div className="flex items-start justify-between">
+                    <div className={`p-3 rounded-lg bg-gradient-to-br ${module.color}`}>
+                      <module.icon className="h-6 w-6 text-white" />
+                    </div>
+                    <Badge variant="outline" className="border-green-500/50 text-green-400">ACTIVE</Badge>
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-white">{module.name}</h3>
+                    <div className="flex items-center gap-2 mt-2">
+                      <div className="flex-1 bg-slate-800 rounded-full h-2 overflow-hidden">
+                        <div className={`h-full bg-gradient-to-r ${module.color}`} style={{ width: `${module.automation}%` }} />
+                      </div>
+                      <span className="text-xs text-slate-400">{module.automation}%</span>
+                    </div>
+                  </div>
+                  <div className="pt-3 border-t border-slate-800">
+                    <div className="text-xs text-slate-500 mb-1">Revenue Impact</div>
+                    <div className="text-xs text-emerald-400 font-medium">{module.impact}</div>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+
+          {/* Manifest */}
+          <Card className="bg-slate-900/50 border-slate-800 backdrop-blur-xl p-12">
+            <div className="space-y-6 text-slate-300">
+              <h3 className="text-3xl font-bold text-white mb-8">Warum LOGIK SYSTEMS existiert</h3>
+              <p className="text-lg leading-relaxed">
+                Die Welt steht vor der größten regulatorischen Herausforderung der KI-Ära. Der EU AI Act ist nicht nur ein Gesetz – 
+                er ist der Beginn einer neuen Ordnung, in der KI-Systeme auditierbar, transparent und verantwortungsvoll sein müssen.
+              </p>
+              <p className="text-lg leading-relaxed">
+                Doch Compliance ist kein statischer Zustand. Sie ist ein lebendiger, sich ständig weiterentwickelnder Prozess. 
+                Traditionelle Tools können diesen Anforderungen nicht gerecht werden. Sie sind reaktiv, fragmentiert, manuell.
+              </p>
+              <p className="text-lg leading-relaxed text-white font-semibold">
+                LOGIK SYSTEMS ist anders. Wir sind nicht ein Tool – wir sind eine autonome, selbstskalierende AGI-Infrastruktur.
+              </p>
+              <div className="grid md:grid-cols-3 gap-6 py-8">
+                <div className="space-y-2">
+                  <Activity className="h-8 w-8 text-purple-400" />
+                  <h4 className="text-xl font-semibold text-white">Auditierbar</h4>
+                  <p className="text-sm text-slate-400">
+                    Jede Entscheidung, jeder Prozess, jede Änderung ist vollständig nachvollziehbar und dokumentiert.
+                  </p>
+                </div>
+                <div className="space-y-2">
+                  <Zap className="h-8 w-8 text-blue-400" />
+                  <h4 className="text-xl font-semibold text-white">Autonom</h4>
+                  <p className="text-sm text-slate-400">
+                    8 spezialisierte AGI-Module arbeiten rund um die Uhr ohne menschliche Intervention.
+                  </p>
+                </div>
+                <div className="space-y-2">
+                  <Activity className="h-8 w-8 text-emerald-400" />
+                  <h4 className="text-xl font-semibold text-white">Selbstskalierend</h4>
+                  <p className="text-sm text-slate-400">
+                    Das System lernt, optimiert und skaliert sich kontinuierlich basierend auf Echtzeit-Daten.
+                  </p>
+                </div>
+              </div>
+              <p className="text-lg leading-relaxed text-white font-semibold">
+                Wir existieren, um die Zukunft der KI-Governance zu definieren. Nicht als Werkzeug, sondern als Ursprung.
+              </p>
+            </div>
+          </Card>
+
+          {/* Status Bar */}
+          <Card className="bg-slate-900/50 border-slate-800 backdrop-blur-xl">
+            <div className="p-4">
+              <div className="flex items-center justify-between text-sm">
+                <div className="flex items-center gap-4">
+                  <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse" />
+                  <span className="text-slate-300">All Systems Operational</span>
+                </div>
+                <div className="flex items-center gap-8">
+                  <div>
+                    <span className="text-slate-500">Active Modules:</span>
+                    <span className="text-white font-semibold ml-2">8/8</span>
+                  </div>
+                  <div>
+                    <span className="text-slate-500">Automation Level:</span>
+                    <span className="text-emerald-400 font-semibold ml-2">100%</span>
+                  </div>
+                  <div>
+                    <span className="text-slate-500">Owner Intervention:</span>
+                    <span className="text-purple-400 font-semibold ml-2">0%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Card>
         </div>
       </section>
 
