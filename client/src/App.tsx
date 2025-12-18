@@ -87,6 +87,8 @@ import { ReferralDashboard } from "./pages/ReferralDashboard";
 import { LeadIntelligenceDashboard } from "./pages/LeadIntelligenceDashboard";
 import { AutomationControlDashboard } from "./pages/AutomationControlDashboard";
 import { AGISwarmDashboard } from "./pages/AGISwarmDashboard";
+import { AGISwarmControlCenter } from "./pages/AGISwarmControlCenter";
+import { AGIRealtimeDashboard } from "./pages/AGIRealtimeDashboard";
 import AdminGrowthAnalytics from "./pages/AdminGrowthAnalytics";
 import LeadMagnetDownload from "./pages/LeadMagnetDownload";
 import IntegrityDashboard from "./pages/IntegrityDashboard";
@@ -161,6 +163,8 @@ function Router() {
       <Route path={"/admin/agi-command"} component={AGICommandCenter} />
       <Route path={"/admin/autonomous"} component={AutonomousModeDashboard} />
       <Route path={"/admin/autonomous-control"} component={AutonomousControlDashboard} />
+      <Route path={"/agi-control-center"} component={AGISwarmControlCenter} />
+      <Route path={"/agi-realtime"} component={AGIRealtimeDashboard} />
       <Route path={"/admin/notification-preferences"} component={NotificationPreferences} />
       <Route path={"/admin/revenue-milestone"} component={RevenueMilestoneDashboard} />
       <Route path={"/dashboard/referral"} component={ReferralProgram} />
